@@ -12,6 +12,31 @@ We want to review geometry, check the correctness of the existing data and make 
 * Resolve Road Alignment Issues
 * Review validations on Attributes / Tags
 
+**Contributors**
+
+[narayan_0710](https://www.openstreetmap.org/user/narayan_0710),
+[sram33](https://www.openstreetmap.org/user/sram33),
+[vinnu888](https://www.openstreetmap.org/user/vinnu888),
+[neela19](https://www.openstreetmap.org/user/neela19),
+[sais1](https://www.openstreetmap.org/user/sais1),
+[jet_01](https://www.openstreetmap.org/user/jet_01),
+[teju_05](https://www.openstreetmap.org/user/teju_05),
+[venki9](https://www.openstreetmap.org/user/venki9),
+[ravi_410](https://www.openstreetmap.org/user/ravi_410),
+[vishwanaths](https://www.openstreetmap.org/user/vishwanaths),
+[prathyu8](https://www.openstreetmap.org/user/prathyu8),
+[priya321](https://www.openstreetmap.org/user/priya321),
+[Avi8008](https://www.openstreetmap.org/user/Avi8008),
+[Ahkild](https://www.openstreetmap.org/user/Akhild),
+[srivani21](https://www.openstreetmap.org/user/srivani21),
+[ali_007](https://www.openstreetmap.org/user/ali_007),
+[riya1](https://www.openstreetmap.org/user/riya1),
+[Ramzz06](https://www.openstreetmap.org/user/Ramzz06)
+[schin7](https://www.openstreetmap.org/user/schin7),
+[Parkar1](https://www.openstreetmap.org/user/Parkar1),
+[syam24](https://www.openstreetmap.org/user/syam24),
+[aneesha1](https://www.openstreetmap.org/user/aneesha1),
+[amani29](https://www.openstreetmap.org/user/amani29)
 
 **Guidelines**
 
