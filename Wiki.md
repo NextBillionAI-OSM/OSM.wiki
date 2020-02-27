@@ -1,6 +1,6 @@
 **Introduction**
 
-NextBillion.AI is an AI tech startup focused on geospatial domain. Our goal is to build clean data sets and contribute to the open street maps community. We are using RapID and JOSM to improve the road geometry of the top 10 cities in India.
+NextBillion.AI is an AI tech startup focused on geospatial domain. Our goal is to build clean data sets and contribute to the open street maps community. We are using RapID and JOSM to improve the road geometry of the top 10 cities in India. Currently reviewing Bangalore and Hyderabad Road Geometry
 
 **Data Projects**
 
@@ -36,7 +36,19 @@ We want to review geometry, check the correctness of the existing data and make 
 [Parkar1](https://www.openstreetmap.org/user/Parkar1),
 [syam24](https://www.openstreetmap.org/user/syam24),
 [aneesha1](https://www.openstreetmap.org/user/aneesha1),
-[amani29](https://www.openstreetmap.org/user/amani29)
+[amani29](https://www.openstreetmap.org/user/amani29),
+[Navya08](https://www.openstreetmap.org/user/navya08),
+[bhargavi15](https://www.openstreetmap.org/user/bhargavi15),
+[pavirala4](https://www.openstreetmap.org/user/pavirala4),
+[ram_ya](https://www.openstreetmap.org/user/ram_ya),
+[ravalik1](https://www.openstreetmap.org/user/ravalik1),
+[spatel19](https://www.openstreetmap.org/user/spatel19),
+[sourav007](https://www.openstreetmap.org/user/sourav007),
+[spandy45](https://www.openstreetmap.org/user/spandy45),
+[roshini19](https://www.openstreetmap.org/user/roshini19),
+[ReddyV](https://www.openstreetmap.org/user/ReddyV)
+
+
 
 **Guidelines**
 
