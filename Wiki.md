@@ -1,6 +1,6 @@
 **Introduction**
 
-NextBillion.AI is an AI tech startup focused on geospatial domain. Our goal is to build clean data sets and contribute to the open street maps community. We are using RapID and JOSM to improve the road geometry of the top 10 cities in India. Currently reviewing Bangalore, Gurgaon, Delhi, Mumbai and Hyderabad Road Geometry
+NextBillion.AI is an AI tech startup focused on geospatial domain. Our goal is to build clean data sets and contribute to the open street maps community. We are using RapID and JOSM to improve the road geometry across India
 
 **Data Projects**
 
